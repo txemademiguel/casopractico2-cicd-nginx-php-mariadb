@@ -36,7 +36,7 @@ Accede en el navegador a `http://localhost:8080`.
 
 ## 🛡️ Secretos en GitHub Actions
 
-En tu repositorio (**Settings -> Secrets and variables -> Actions**), configura:
+En tu repositorio (**Settings -> Secrets and variables -> Actions**), configura los Repository secrets:
 - `MARIADB_ROOT_PASSWORD`: `docker123`
 - `MARIADB_DATABASE`: `empresa`
 - `MARIADB_USER`: `alumno_daw`
